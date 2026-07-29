@@ -1,0 +1,60 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+body {
+  @apply bg-slate-50 text-slate-900 font-sans antialiased;
+  background-image: radial-gradient(#cbd5e1 1px, transparent 1px);
+  background-size: 32px 32px; /* Pattern sghir bach maybanch vide */
+}
+
+/* --- CLASSE MAGIQUE : GLASS PANEL --- */
+.glass-panel {
+  @apply bg-white/70 backdrop-blur-xl border border-white/50 shadow-xl;
+}
+
+/* --- INPUTS PREMIUM --- */
+.input-hot {
+  @apply w-full px-4 py-3 rounded-xl border border-slate-200 bg-white/60 
+  focus:bg-white focus:ring-2 focus:ring-primary-500/20 focus:border-primary-500 
+  transition-all duration-300 outline-none text-sm font-medium;
+}
+
+/* --- BOUTONS PREMIUM --- */
+.btn-primary {
+  @apply w-full bg-primary-600 hover:bg-primary-700 text-white font-semibold py-3 rounded-xl 
+  shadow-lg shadow-primary-600/30 active:scale-[0.98] transition-all duration-200 
+  flex items-center justify-center gap-2;
+}
+
+/* Scrollbar Nqiya */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-thumb {
+  @apply bg-slate-300 rounded-full;
+}
+
+.label-hot {
+  @apply text-xs font-bold text-slate-500 uppercase ml-1 mb-1 block;
+}
+
+/* L-Icone li wast input */
+.icon-input {
+  @apply absolute left-4 top-3.5 text-indigo-400;
+}
+
+/* Bach t-7iyd l-3in dyal Edge o Chrome */
+input::-ms-reveal,
+input::-ms-clear {
+  display: none;
+}
+
+/* Bach t-7iyd l-3in dyal Safari (ila bghiti) */
+input::-webkit-contacts-auto-fill-button,
+input::-webkit-credentials-auto-fill-button {
+  visibility: hidden;
+  display: none !important;
+  pointer-events: none;
+}
